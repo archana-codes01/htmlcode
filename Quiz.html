@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini Quiz &#9829;&#65039;</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <div id="q1" class="question">
+
+        <h2>Question 1 of 10</h2>
+
+        <p>Where did I first start noticing you? &#128064;</p>
+
+        <button onclick="nextQuestion(true,'q1','q2')">
+            Your Brother's Engagement 
+        </button>
+
+        <button onclick="nextQuestion(false,'q1','q2')">
+            College
+        </button>
+
+        <button onclick="nextQuestion(false,'q1','q2')">
+            Temple
+        </button>
+
+    </div>
+
+    <div id="q2" class="question">
+
+        <h2>Question 2 of 10</h2>
+
+        <p>What color shirt were you wearing when I first noticed you? &#9829;&#65039;</p>
+
+        <button onclick="nextQuestion(false,'q2','q3')">White</button>
+
+        <button onclick="nextQuestion(false,'q2','q3')">Blue</button>
+
+        <button onclick="nextQuestion(true,'q2','q3')">Black </button>
+
+    </div>
+
+    <div id="q3" class="question">
+
+        <h2>Question 3 of 10</h2>
+
+        <p>What was the first thing I noticed about you? &#10024;</p>
+
+        <button onclick="nextQuestion(true,'q3','q4')">Your Smile </button>
+
+        <button onclick="nextQuestion(false,'q3','q4')">Your Watch</button>
+
+        <button onclick="nextQuestion(false,'q3','q4')">Your Shoes</button>
+
+    </div>
+
+    <div id="q4" class="question">
+
+        <h2>Question 4 of 10</h2>
+
+        <p>Where did we keep meeting later? &#129760;</p>
+
+        <button onclick="nextQuestion(false,'q4','q5')">Mall</button>
+
+        <button onclick="nextQuestion(true,'q4','q5')">Temple </button>
+
+        <button onclick="nextQuestion(false,'q4','q5')">Cinema</button>
+
+    </div>
+
+    <div id="q5" class="question">
+
+        <h2>Question 5 of 10</h2>
+
+        <p>Who became another precious friend because of you? &#9786;&#65039;</p>
+
+        <button onclick="nextQuestion(true,'q5','q6')">Ashish </button>
+
+        <button onclick="nextQuestion(false,'q5','q6')">Rahul</button>
+
+        <button onclick="nextQuestion(false),'q5','q6'">Rohit</button>
+
+    </div>
+
+   
+	<div id="q6" class="question">
+			<h2>Question 6 of 10</h2>
+
+<p>Where did we reconnect after a long time? &#10024;</p>
+
+<button onclick="nextQuestion(true,'q6','q7')">
+NMIET college
+</button>
+
+<button onclick="nextQuestion(false,'q6','q7')">
+Temple
+</button>
+
+<button onclick="nextQuestion(false,'q6','q7')">
+Reception Party
+</button>
+	</div>
+	<div id="q7" class="question">
+		<h2>Question 7 of 10</h2>
+
+<p>What did I notice when we spent time together at your home? &#9829;&#65039;</p>
+
+<button onclick="nextQuestion(false,'q7','q8')">
+Your Cooking Skills
+</button>
+
+<button onclick="nextQuestion(true,'q7','q8')">
+Your Emotional Side 
+</button>
+
+<button onclick="nextQuestion(false,'q7','q8')">
+Your Fashion Sense
+</button>
+	</div>
+	
+	<div id="q8" class="question">
+			<h2>Question 8 of 10</h2>
+
+<p>How did I feel around you? &#129730;</p>
+
+<button onclick="nextQuestion(false,'q8','q9')">
+Nervous
+</button>
+
+<button onclick="nextQuestion(true,'q8','q9')">
+Safe and Comfortable 
+</button>
+
+<button onclick="nextQuestion(false,'q8','q9')">
+Confused
+</button>
+	</div>
+	<div id="q9" class="question">
+	<h2>Question 9 of 10</h2>
+
+<p>What happened after we exchanged numbers? &#10024;</p>
+
+<button onclick="nextQuestion(true,'q9','q10')">
+We started texting 
+</button>
+
+<button onclick="nextQuestion(false,'q9','q10')">
+We never talked again
+</button>
+
+<button onclick="nextQuestion(false,'q9','q10')">
+We became classmates
+</button>
+	</div>
+	<div id="q10" class="question">
+		<h2>Question 10 of 10</h2>
+
+<p>Did you enjoy this little journey through our memories? &#128150;</p>
+
+<button onclick="finishQuiz(true)">
+Absolutely 
+</button>
+
+<button onclick="finishQuiz(true)">
+Of Course 
+</button>
+
+<button onclick="finishQuiz(true)">
+Definitely 
+</button>
+	</div>
+	
+	 <div id="result">
+
+        <h1>&#127872; Quiz Completed &#127872;</h1>
+
+        <h2 id="scoreCard"></h2>
+
+        <p id="resultMessage"></p>
+
+        <button onclick="location.href='finalmsg.html'">
+            &#128140; One Last Thing...
+        </button>
+
+    </div>
+	
+    <script src="quiz.js"></script>
+
+</body>
+</html>
